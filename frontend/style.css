@@ -1,0 +1,61 @@
+/* Custom styling for GraphVision */
+
+/* Transparent checkerboard pattern for cutouts */
+.checkerboard {
+  background-color: #0b0f19;
+  background-image: 
+    linear-gradient(45deg, #131926 25%, transparent 25%), 
+    linear-gradient(-45deg, #131926 25%, transparent 25%), 
+    linear-gradient(45deg, transparent 75%, #131926 75%), 
+    linear-gradient(-45deg, transparent 75%, #131926 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+}
+
+/* Algorithm tab active styling */
+.algo-tab.active {
+  background-gradient: linear-gradient(to right, #4f46e5, #06b6d4);
+  background-color: #4f46e5;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+}
+
+.algo-tab:not(.active) {
+  color: #94a3b8;
+}
+
+.algo-tab:not(.active):hover {
+  background-color: #1e293b;
+  color: #f1f5f9;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Highlighted object table row */
+tr.highlighted-row {
+  background-color: rgba(99, 102, 241, 0.2) !important;
+  border-left: 3px solid #818cf8;
+}
+
+/* Canvas styling */
+#main-canvas {
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+  transition: border-color 0.2s ease;
+}
